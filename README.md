@@ -10,7 +10,7 @@ between tiny text at 7680×2160 and huge UI at 3840×1080 HiDPI, with nothing in
 Resizer lets you run **5120×1440 HiDPI**, **5760×1620 HiDPI**, **6400×1800 HiDPI**, or any size you type,
 on Apple Silicon (M1, M2, M3, M4) and Intel Macs.
 
-**[⬇ Download the latest release](../../releases/latest)** · macOS 11 Big Sur or later · Apple Silicon & Intel
+**[⬇ Download the latest release](../../releases/latest)** ([direct link](../../raw/main/download/Resizer-1.1.dmg.zip)) · macOS 11 Big Sur or later · Apple Silicon & Intel
 
 ---
 
